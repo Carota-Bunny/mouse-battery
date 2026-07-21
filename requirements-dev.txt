@@ -1,0 +1,2 @@
+Pillow>=12,<13
+PyInstaller>=6.11,<7
